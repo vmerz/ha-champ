@@ -23,7 +23,7 @@ pytest-homeassistant-custom-component @ git+https://github.com/MatthewFlamm/pyte
 pytest-cov>=4.1.0
 
 # Development tools
-pre-commit>=3.5.0     # Git hooks
+pre-commit>=4.6.0     # Git hooks
 pydocstyle>=6.3.0     # Docstring style checker
 
 # Documentation
